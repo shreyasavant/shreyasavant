@@ -10,8 +10,8 @@
 
 * **SWin** - A sliding-window framework for maintaining coherence in LLM-driven dialogue systems (CAI 2026)
 * **Bias Research** - Investigating causal bias in LLMs using the Potential Outcomes Framework (EACL 2026)
-* **SpokenWeb Search Engine** — Open-source platform for literary audio archives ([Zenodo](https://doi.org/10.5281/zenodo.17705608))
-* **Multi-Agent Energy Systems** — Developing coordination mechanisms for distributed power-grid optimization
+* **SpokenWeb Search Engine** - Open-source platform for literary audio archives ([Zenodo](https://doi.org/10.5281/zenodo.17705608))
+* **Multi-Agent Energy Systems** - Developing coordination mechanisms for distributed power-grid optimization
 
 ## 🌐 Connect
 
@@ -67,9 +67,3 @@
 * Publications at CAI 2026 and EACL 2026
 * Speaker at Blacklight Summit 2025
 * Panellist, Skills Summit 2025 (Consortium of English-Language CEGEPs, Colleges and Universities of Quebec)
-
-## 📫 Contact
-
-* Email: [shreyasavant10@gmail.com](mailto:shreyasavant10@gmail.com)
-* LinkedIn: linkedin.com/in/shreyasavant
-* Portfolio: shreyasavant.github.io 
